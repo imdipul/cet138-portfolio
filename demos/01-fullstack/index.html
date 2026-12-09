@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore a simulated full stack request and response, from browser UI to API, database and back.">
+    <title>Request, response — Full Stack Demo</title>
+    <link rel="stylesheet" href="../../assets/css/demo-base.css">
+    <link rel="stylesheet" href="flow.css">
+    <script src="flow.js" defer></script>
+  </head>
+  <body>
+    <header class="demo-header">
+      <a class="demo-brand" href="../../index.html"><img class="brand-mark" src="../../assets/images/dipul-poudel-avatar.webp" alt="" width="34" height="34"> DIPUL POUDEL <span class="brand-divider">/</span> CET138</a>
+      <a class="back-link" href="../../index.html#fullstack">← Portfolio overview</a>
+    </header>
+    <main class="demo-main">
+      <div class="demo-eyebrow"><span>DEMO 01</span><span>THE REQUEST / RESPONSE CYCLE</span></div>
+      <div class="demo-title-row">
+        <div><h1>Follow an HTTP request<br><em>through every layer.</em></h1>
+          <p class="lead">Follow an action from the browser, through a server and database, and back. This is a local simulation—not a real API connection.</p>
+        </div>
+        <div class="method-stamp"><span>HTTP</span><strong>↔</strong><small>CLIENT / SERVER</small></div>
+      </div>
+
+      <!-- Contrast prepared static files with a request handled by application logic. -->
+      <section class="static-dynamic" aria-label="Static and dynamic request comparison">
+        <article class="compare-card"><span class="label">STATIC FILE</span><h2>One-way delivery</h2><p>Browser requests a prepared document; server returns the file without running application logic for that request.</p><div class="mini-flow"><b>Browser</b><span>←</span><b>HTML file</b></div></article>
+        <article class="compare-card compare-dynamic"><span class="label">DYNAMIC APP</span><h2>Data-driven exchange</h2><p>Application logic can validate the request, use stored data, then shape a response for the interface.</p><div class="mini-flow"><b>Browser</b><span>↔</span><b>API + data</b></div></article>
+      </section>
+
+      <!-- Step through a simulated client, HTTP, API, database, and UI lifecycle. -->
+      <section class="simulator" aria-labelledby="sim-title">
+        <div class="simulator-top">
+          <div><p class="label">INTERACTIVE SIMULATOR</p><h2 id="sim-title">Choose a request</h2></div>
+          <label class="scenario-control" for="scenario">Scenario
+            <select id="scenario">
+              <option value="get">GET — view projects</option>
+              <option value="post">POST — add a project</option>
+              <option value="invalid">POST — validation error</option>
+              <option value="unauthorized">GET — unauthenticated</option>
+            </select>
+          </label>
+        </div>
+        <div class="request-preview">
+          <div><span class="label">REQUEST PREVIEW</span><code id="request-line">GET /api/projects</code></div>
+          <pre id="request-body" role="group" aria-label="Request headers and JSON body"></pre>
+        </div>
+        <div class="flow-track" role="group" aria-label="Request pipeline">
+          <div class="flow-step" data-step="0"><span>01</span><strong>Client UI</strong><small>Collect action</small></div>
+          <span class="track-arrow" aria-hidden="true">→</span>
+          <div class="flow-step" data-step="1"><span>02</span><strong>HTTP request</strong><small>Method + payload</small></div>
+          <span class="track-arrow" aria-hidden="true">→</span>
+          <div class="flow-step" data-step="2"><span>03</span><strong>Server / API</strong><small>Route + validate</small></div>
+          <span class="track-arrow" aria-hidden="true">→</span>
+          <div class="flow-step" data-step="3"><span>04</span><strong>Database</strong><small>Read / write</small></div>
+          <span class="track-arrow" aria-hidden="true">→</span>
+          <div class="flow-step" data-step="4"><span>05</span><strong>Response</strong><small>Status + JSON</small></div>
+          <span class="track-arrow" aria-hidden="true">→</span>
+          <div class="flow-step" data-step="5"><span>06</span><strong>UI update</strong><small>Render result</small></div>
+        </div>
+        <div class="sim-controls">
+          <button class="demo-button primary" id="next-step" type="button">Start simulation <span aria-hidden="true">→</span></button>
+          <button class="demo-button quiet" id="reset-flow" type="button">Reset</button>
+          <p class="step-status" id="step-status" aria-live="polite">Ready. Choose a request, then start the simulation.</p>
+        </div>
+        <!-- Progress detail and the evolving HTTP response are updated at each step. -->
+        <div class="result-grid">
+          <div class="stage-output"><span class="label">LAYER DETAIL</span><p id="stage-detail">The browser UI starts an action. Select a scenario above to see the request shape.</p></div>
+          <div class="response-output"><span class="label">RESPONSE / UI</span><pre id="response-output">No response yet. The browser has not sent the request.</pre></div>
+        </div>
+      </section>
+      <!-- Key distinction between transport status, response data, and server-side checks. -->
+      <aside class="concept-note"><strong>What to notice</strong><p>An HTTP status communicates the outcome; a response body carries data. A real application must also handle failed requests, validate untrusted input on the server, and protect private routes.</p></aside>
+      <nav class="demo-pagination" aria-label="Other demonstrations">
+        <a href="../02-html/index.html">Next: semantic HTML <span aria-hidden="true">→</span></a>
+        <a href="../../index.html#work">All five topics ↑</a>
+      </nav>
+    </main>
+    <footer class="demo-footer"><span>DIPUL POUDEL / CET138</span><span>Browser-side simulation · no backend connection</span></footer>
+  </body>
+</html>

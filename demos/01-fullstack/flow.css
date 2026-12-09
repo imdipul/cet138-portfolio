@@ -1,0 +1,60 @@
+/* Static-versus-dynamic comparison cards */
+.static-dynamic { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2.4rem; }
+.compare-card { padding: 1.2rem 1.3rem; border: 1px solid var(--demo-line); background: var(--demo-surface); }
+.compare-card h2 { margin: .55rem 0 .35rem; font-size: 1.06rem; }
+.compare-card p { min-height: 3rem; margin: 0; color: var(--demo-muted); font-size: .78rem; }
+.label { color: var(--demo-muted); }
+.compare-dynamic { background: #e8ebfa; border-color: #cbd3f4; }
+.mini-flow { display: flex; align-items: center; gap: .6rem; margin-top: 1rem; font-size: .68rem; }
+.mini-flow b { padding: .3rem .55rem; background: rgb(255 255 255 / 65%); font-weight: 600; }
+.mini-flow span { color: var(--demo-blue); }
+/* Request preview, six pipeline stages, and their active states */
+.simulator { padding: 1.5rem; border: 1px solid var(--demo-line); background: var(--demo-surface); }
+.simulator-top { display: flex; justify-content: space-between; align-items: end; gap: 1rem; }
+.simulator-top h2 { margin: .25rem 0 0; font-size: 1.2rem; }
+.scenario-control { display: grid; gap: .35rem; color: var(--demo-muted); font-size: .7rem; }
+.scenario-control select { min-width: 220px; padding: .55rem .65rem; border: 1px solid var(--demo-line); background: var(--demo-paper); color: var(--demo-ink); }
+.request-preview { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.3rem; padding: 1rem; background: #20231f; color: #f5f4ef; }
+.request-preview .label { color: #afb3a8; }
+.request-preview code { display: block; margin-top: .55rem; color: var(--demo-lime); font: .8rem 'SFMono-Regular', Consolas, monospace; }
+.request-preview pre, .response-output pre { margin: .55rem 0 0; white-space: pre-wrap; overflow-wrap: anywhere; font: .68rem/1.6 'SFMono-Regular', Consolas, monospace; }
+.flow-track { display: flex; align-items: stretch; gap: .35rem; margin-block: 1.5rem; }
+.flow-step { flex: 1; min-width: 0; min-height: 100px; padding: .65rem .5rem; display: flex; flex-direction: column; border: 1px solid var(--demo-line); background: var(--demo-paper); transition: background 180ms ease, color 180ms ease, border-color 180ms ease; }
+.flow-step > span { color: var(--demo-muted); font: .57rem 'SFMono-Regular', Consolas, monospace; }
+.flow-step strong { margin-top: .6rem; font-size: .66rem; line-height: 1.25; }
+.flow-step small { margin-top: .2rem; color: var(--demo-muted); font-size: .58rem; }
+.flow-step.is-active { border-color: var(--demo-blue); background: var(--demo-blue); color: white; }
+.flow-step.is-active > span, .flow-step.is-active small { color: #e4e9ff; }
+.flow-step.is-done { border-color: #b6cc56; background: #edf4d4; color: #263018; }
+.flow-step.is-skipped { border-style: dashed; border-color: #bb8b55; background: #fff3e5; color: #62451f; }
+.flow-step.is-skipped small { color: #75562c; }
+.track-arrow { align-self: center; color: var(--demo-muted); font-size: .8rem; }
+.sim-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; padding-block: .9rem; border-top: 1px solid var(--demo-line); }
+.demo-button { min-height: 40px; padding: .55rem .85rem; border: 1px solid var(--demo-ink); cursor: pointer; font-size: .73rem; font-weight: 600; }
+.demo-button.primary { background: var(--demo-ink); color: white; }
+.demo-button.primary:hover { background: var(--demo-blue); border-color: var(--demo-blue); }
+.demo-button.quiet { background: transparent; color: var(--demo-ink); }
+.demo-button:focus-visible, .scenario-control select:focus-visible { outline: 3px solid #8095f5; outline-offset: 2px; }
+.step-status { flex: 1; margin: 0 0 0 .5rem; color: var(--demo-muted); font-size: .69rem; }
+.result-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: .6rem; }
+.stage-output, .response-output { min-height: 115px; padding: .9rem 1rem; background: var(--demo-paper); }
+.stage-output p { margin: .55rem 0 0; font-size: .76rem; }
+.response-output { background: #f0f1ec; }
+.response-output pre { color: #292b27; }
+/* Explanatory note and narrow-screen simulator layouts */
+.concept-note { display: grid; grid-template-columns: 150px 1fr; gap: 1rem; margin-block: 1.8rem 2.4rem; padding: 1.2rem; border-left: 3px solid var(--demo-lime); background: var(--demo-surface); }
+.concept-note strong { font-size: .82rem; }
+.concept-note p { margin: 0; color: var(--demo-muted); font-size: .78rem; }
+@media (max-width: 760px) {
+  .flow-track { display: grid; grid-template-columns: 1fr 1fr; }
+  .track-arrow { display: none; }
+  .flow-step { min-height: 90px; }
+}
+@media (max-width: 520px) {
+  .static-dynamic, .request-preview, .result-grid { grid-template-columns: 1fr; }
+  .simulator { padding: 1rem; }
+  .simulator-top { align-items: start; flex-direction: column; }
+  .scenario-control, .scenario-control select { width: 100%; }
+  .step-status { flex-basis: 100%; margin: .3rem 0 0; }
+  .concept-note { grid-template-columns: 1fr; }
+}

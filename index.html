@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ef">
+    <meta name="description" content="Dipul Poudel's CET138 portfolio: five practical demonstrations of full stack development, HTML, CSS, Bootstrap and JavaScript.">
+    <title>Dipul Poudel — Full Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="assets/css/site.css">
+    <script src="assets/js/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <!-- Primary site navigation and theme control -->
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Dipul Poudel portfolio home">
+        <img class="wordmark-mark" src="assets/images/dipul-poudel-avatar.webp" alt="" width="42" height="42" fetchpriority="high">
+        <span>Dipul Poudel <small>CET138 · Portfolio</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span><span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#fullstack">Full stack</a>
+        <a href="#html">HTML</a>
+        <a href="#css">CSS</a>
+        <a href="#bootstrap">Bootstrap</a>
+        <a href="#javascript">JavaScript</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme">
+          <span aria-hidden="true">◐</span><span class="theme-label">Dark mode</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Portfolio introduction and interactive full-stack layer inspector -->
+      <section class="hero section-wrap" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> JUNIOR DEVELOPER · CET138</p>
+          <h1 id="hero-title">I build things<br>for the <em>web.</em></h1>
+          <p class="hero-intro">I'm Dipul — learning how thoughtful interfaces, reliable code and useful data come together. This portfolio is my hands-on tour through the full stack.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#about-the-web">How the web fits together <span aria-hidden="true">↘</span></a>
+          </div>
+          <div class="hero-meta"><span>01 — 05</span><span>Five ideas. Five working demos.</span></div>
+        </div>
+        <section class="hero-art" aria-labelledby="flow-title">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <h2 class="flow-label" id="flow-title">Select a layer to inspect</h2>
+          <div class="flow-tabs" role="tablist" aria-label="Full-stack layers">
+            <button class="flow-node node-browser is-selected" id="layer-client" type="button" role="tab" aria-selected="true" aria-controls="layer-detail" tabindex="0" data-layer="client">
+              <span class="node-icon" aria-hidden="true">▣</span><strong>Browser</strong><small>presentation</small>
+            </button>
+            <button class="flow-node node-api" id="layer-server" type="button" role="tab" aria-selected="false" aria-controls="layer-detail" tabindex="-1" data-layer="server">
+              <span class="node-icon" aria-hidden="true">⌘</span><strong>Server / API</strong><small>application logic</small>
+            </button>
+            <button class="flow-node node-data" id="layer-database" type="button" role="tab" aria-selected="false" aria-controls="layer-detail" tabindex="-1" data-layer="database">
+              <span class="node-icon" aria-hidden="true">▤</span><strong>Database</strong><small>persistent data</small>
+            </button>
+          </div>
+          <span class="flow-arrow arrow-one" aria-hidden="true">→</span>
+          <span class="flow-arrow arrow-two" aria-hidden="true">→</span>
+          <span class="flow-arrow arrow-three" aria-hidden="true">←</span>
+          <div class="flow-detail" id="layer-detail" role="tabpanel" tabindex="0" aria-labelledby="layer-client">
+            <strong class="flow-detail-title" id="layer-name">Browser / client</strong>
+            <p id="layer-description" aria-live="polite">Displays the interface, gathers user actions, sends HTTP requests and renders the response.</p>
+            <span class="flow-scope">Conceptual flow · not a live server</span>
+          </div>
+          <span class="art-index">FIG. 01</span>
+        </section>
+        <a class="scroll-cue" href="#about-the-web"><span aria-hidden="true">↓</span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <!-- Overview of static pages and data-driven applications -->
+      <section class="web-note section-wrap" id="about-the-web" aria-labelledby="web-note-title">
+        <div class="section-kicker"><span>THE BIG PICTURE</span></div>
+        <div class="web-note-grid">
+          <h2 id="web-note-title">Two kinds of web.<br><em>One connected experience.</em></h2>
+          <div class="web-note-copy">
+            <p>A <strong>static site</strong> serves files as they are: the browser receives HTML, CSS and JavaScript that are already prepared. A <strong>dynamic application</strong> responds to a user's request, often combining interface code with server-side logic and stored data.</p>
+            <div class="compare-row">
+              <div><span class="compare-label">STATIC</span><p>Browser ← prepared files</p><small>Good for publishing fixed content.</small></div>
+              <div><span class="compare-label compare-live">DYNAMIC</span><p>Browser ↔ API ↔ database</p><small>Useful when content changes with data or actions.</small></div>
+            </div>
+            <p class="fine-print">These are patterns, not a quality ranking. Many real products use both.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Five module topics, each paired with a standalone working demo -->
+      <section class="work-section section-wrap" id="work" aria-labelledby="work-title">
+        <div class="section-kicker"><span>THE WORK</span><span>FIVE FOUNDATIONS</span></div>
+        <div class="work-heading">
+          <h2 id="work-title">A closer look at<br><em>what makes the web work.</em></h2>
+          <p>Each stop has a short explanation and a practical, standalone demo. Follow the flow, inspect the markup, and try the controls.</p>
+        </div>
+
+        <article class="topic-card topic-featured" id="fullstack">
+          <div class="topic-number">01</div>
+          <div class="topic-copy">
+            <p class="eyebrow">THE CONNECTION</p>
+            <h3>What is full stack development?</h3>
+            <p>Full stack work connects the user-facing frontend to backend services and data storage. A developer needs to understand how information travels between those layers—not just how each looks in isolation.</p>
+            <div class="topic-detail"><strong>In the demo</strong><span>Choose a request scenario and step through the client, API, database and response. Compare a static file with a dynamic request.</span></div>
+            <p class="takeaway"><b>Key ideas</b> Client · HTTP · routing · validation · persistence</p>
+          </div>
+          <div class="topic-side"><span class="topic-glyph glyph-flow" aria-hidden="true">↔</span><a class="button button-dark" href="demos/01-fullstack/index.html">Open flow simulator <span aria-hidden="true">↗</span></a></div>
+        </article>
+
+        <article class="topic-card" id="html">
+          <div class="topic-number">02</div>
+          <div class="topic-copy">
+            <p class="eyebrow">THE STRUCTURE</p>
+            <h3>HTML gives content meaning.</h3>
+            <p>Semantic HTML describes what each part of a page is for. Landmarks, headings, labels and table headers make content easier to navigate for people and assistive technology.</p>
+            <div class="topic-detail"><strong>In the demo</strong><span>Explore a semantic project brief, accessible form, labelled table and optional markup guide.</span></div>
+            <p class="takeaway"><b>Key ideas</b> Elements · landmarks · forms · accessible names</p>
+          </div>
+          <div class="topic-side"><span class="topic-glyph" aria-hidden="true">&lt;/&gt;</span><a class="button button-outline" href="demos/02-html/index.html">Explore HTML demo <span aria-hidden="true">↗</span></a></div>
+        </article>
+
+        <article class="topic-card" id="css">
+          <div class="topic-number">03</div>
+          <div class="topic-copy">
+            <p class="eyebrow">THE PRESENTATION</p>
+            <h3>CSS shapes the experience.</h3>
+            <p>CSS controls visual hierarchy, spacing and responsive layout. Grid arranges page regions; Flexbox aligns items within a component; custom properties keep a design system consistent.</p>
+            <div class="topic-detail"><strong>In the demo</strong><span>Resize the page to see the layout adapt. Inspect grid, flex alignment, focus states and the box model—without a framework.</span></div>
+            <p class="takeaway"><b>Key ideas</b> Cascade · Grid · Flexbox · box model · media queries</p>
+          </div>
+          <div class="topic-side"><span class="topic-glyph glyph-css" aria-hidden="true">◫</span><a class="button button-outline" href="demos/03-css/index.html">Explore CSS demo <span aria-hidden="true">↗</span></a></div>
+        </article>
+
+        <article class="topic-card" id="bootstrap">
+          <div class="topic-number">04</div>
+          <div class="topic-copy">
+            <p class="eyebrow">THE TOOLKIT</p>
+            <h3>Bootstrap speeds up the build.</h3>
+            <p>Bootstrap is a CSS and JavaScript framework with a responsive 12-column grid, reusable components and utilities. Its conventions help teams assemble consistent interfaces quickly.</p>
+            <div class="topic-detail"><strong>In the demo</strong><span>Browse an opportunity board built with Bootstrap's grid, cards, badges, navbar and modal. The framework files are local.</span></div>
+            <p class="takeaway"><b>Key ideas</b> Containers · breakpoints · components · utilities</p>
+          </div>
+          <div class="topic-side"><span class="topic-glyph glyph-bootstrap" aria-hidden="true">B</span><a class="button button-outline" href="demos/04-bootstrap/index.html">Explore Bootstrap demo <span aria-hidden="true">↗</span></a></div>
+        </article>
+
+        <article class="topic-card" id="javascript">
+          <div class="topic-number">05</div>
+          <div class="topic-copy">
+            <p class="eyebrow">THE BEHAVIOUR</p>
+            <h3>JavaScript makes it interactive.</h3>
+            <p>JavaScript responds to events, updates the interface and transforms data. In a browser, it can also retain small amounts of state locally and work with asynchronous responses.</p>
+            <div class="topic-detail"><strong>In the demo</strong><span>Add, search, filter and complete project tasks. See live metrics, persistent browser state and simulated loading/error feedback.</span></div>
+            <p class="takeaway"><b>Key ideas</b> Events · arrays · DOM · validation · localStorage · async</p>
+          </div>
+          <div class="topic-side"><span class="topic-glyph glyph-js" aria-hidden="true">JS</span><a class="button button-outline" href="demos/05-javascript/index.html">Explore JavaScript demo <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </section>
+
+      <!-- Context for the portfolio -->
+      <section class="about-section section-wrap" id="about" aria-labelledby="about-title">
+        <div class="section-kicker"><span>ABOUT THIS PORTFOLIO</span><span>CET138 · 2026</span></div>
+        <div class="about-grid">
+          <h2 id="about-title">Built to be<br><em>explored.</em></h2>
+          <div>
+            <p>This portfolio is a practical companion to my CET138 Full Stack Development studies. Each demo is designed to explain one idea clearly and let you test it yourself.</p>
+            <p class="student-mark">Dipul Poudel <span>·</span> CET138 student</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Site attribution and return-to-top link -->
+    <footer class="site-footer">
+      <a class="wordmark footer-mark" href="#top"><img class="wordmark-mark" src="assets/images/dipul-poudel-avatar.webp" alt="" width="42" height="42" loading="lazy"><span>Dipul Poudel <small>CET138 Portfolio</small></span></a>
+      <p>CET138 portfolio by Dipul Poudel. <span>© 2026 · Independent demonstrations.</span></p>
+      <a class="back-top" href="#top">BACK TO TOP ↑</a>
+    </footer>
+  </body>
+</html>

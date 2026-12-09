@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An interactive project tracker demonstrating JavaScript state, events, filtering, local storage and async states.">
+    <title>Project tracker — JavaScript Demo</title>
+    <link rel="stylesheet" href="../../assets/css/demo-base.css">
+    <link rel="stylesheet" href="tracker.css">
+    <script src="tracker.js" defer></script>
+  </head>
+  <body>
+    <header class="demo-header">
+      <a class="demo-brand" href="../../index.html"><img class="brand-mark" src="../../assets/images/dipul-poudel-avatar.webp" alt="" width="34" height="34"> DIPUL POUDEL <span class="brand-divider">/</span> CET138</a>
+      <a class="back-link" href="../../index.html#javascript">← Portfolio overview</a>
+    </header>
+    <main class="demo-main tracker-main">
+      <div class="demo-eyebrow"><span>DEMO 05</span><span>EVENTS / STATE / STORAGE</span></div>
+      <!-- App purpose and where this example stores its state -->
+      <section class="tracker-heading" aria-labelledby="tracker-title">
+        <div><p class="label">YOUR PERSONAL PROJECT BENCH</p><h1 id="tracker-title">Manage project tasks<br><em>in the browser.</em></h1><p class="lead">Add, complete, filter and search tasks. The list, counts and completion percentage are all derived from one JavaScript state array.</p></div>
+        <div class="local-stamp"><span>STATE</span><strong>LOCAL</strong><small>localStorage / this browser</small></div>
+      </section>
+
+      <!-- Metrics are calculated from the same task array used by the list. -->
+      <section class="metrics" aria-label="Project tracker metrics">
+        <article class="metric-card"><span>ALL TASKS</span><strong id="metric-total">0</strong><small>Across every project</small></article>
+        <article class="metric-card"><span>TO DO</span><strong id="metric-active">0</strong><small>Still in progress</small></article>
+        <article class="metric-card"><span>COMPLETED</span><strong id="metric-done">0</strong><small>Checked off</small></article>
+        <article class="metric-card metric-progress"><span>COMPLETION</span><strong id="metric-percent">0%</strong><small>Of your current list</small></article>
+      </section>
+
+      <!-- Task entry, filters, search, completion, deletion, and reset controls -->
+      <section class="tracker-panel" aria-labelledby="tasks-title">
+        <div class="panel-heading"><div><p class="label">THE WORK</p><h2 id="tasks-title">My tasks</h2></div><p class="storage-note" id="storage-note">Saved in this browser</p></div>
+        <form class="add-form" id="task-form">
+          <label class="sr-only" for="task-title">New task title</label>
+          <input id="task-title" name="title" type="text" maxlength="80" placeholder="Add a task to your project…" required>
+          <label class="sr-only" for="task-project">Project category</label>
+          <select id="task-project" name="project" aria-label="Project category"><option>Portfolio</option><option>Learning</option><option>Community</option></select>
+          <button type="submit">Add task <span aria-hidden="true">+</span></button>
+        </form>
+        <p class="feedback" id="feedback" aria-live="polite" role="status"></p>
+        <div class="list-tools">
+          <div class="filter-group" role="group" aria-label="Filter tasks">
+            <button type="button" class="filter-button is-selected" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-button" data-filter="active" aria-pressed="false">To do</button>
+            <button type="button" class="filter-button" data-filter="done" aria-pressed="false">Done</button>
+          </div>
+          <label class="search-control"><span aria-hidden="true">⌕</span><span class="sr-only">Search tasks</span><input id="task-search" type="search" placeholder="Title or category…"></label>
+        </div>
+        <ul id="task-list" class="task-list" aria-live="polite" aria-busy="false"></ul>
+        <div class="panel-bottom">
+          <span id="visible-count">0 tasks shown</span>
+          <button class="reset-button" type="button" id="reset-tasks">Reset example list</button>
+        </div>
+      </section>
+
+      <!-- Local simulation of an asynchronous JSON success and HTTP 503 failure -->
+      <section class="async-panel" aria-labelledby="async-title">
+        <div><p class="label">ASYNC / JSON PRACTICE</p><h2 id="async-title">Loading, success &amp; failure</h2><p>These controls simulate an API response without making a network request. One returns JSON; the other returns a simulated HTTP 503 so the interface can show an error state.</p></div>
+        <div class="async-actions"><button type="button" id="load-samples" class="async-button">Load sample tasks <span aria-hidden="true">↓</span></button><button type="button" id="simulate-error" class="async-button async-secondary">Try error state</button></div>
+        <p class="async-status" id="async-status" role="status" aria-live="polite">Ready when you are.</p>
+      </section>
+      <!-- Short guide to the state, persistence, and async mechanics in tracker.js -->
+      <aside class="logic-note" aria-labelledby="logic-title">
+        <h2 id="logic-title">How the tracker works</h2>
+        <dl class="mechanics-grid">
+          <div><dt>One source of truth</dt><dd>The <code>state</code> array drives task rendering, search and filters. Add, toggle and delete events update that array before rendering again.</dd></div>
+          <div><dt>Derived metrics</dt><dd><code>state.reduce(…)</code> counts totals and completion; <code>state.filter(…)</code> produces the visible tasks.</dd></div>
+          <div><dt>Validation &amp; persistence</dt><dd>Trimmed titles need 2–80 characters. <code>localStorage</code> saves JSON and reloads it on the next visit to this browser.</dd></div>
+          <div><dt>Async response handling</dt><dd>Sample JSON is parsed inside <code>try/catch/finally</code>; loading and HTTP 503 error feedback update without an uncaught exception.</dd></div>
+        </dl>
+      </aside>
+      <nav class="demo-pagination" aria-label="Other demonstrations"><a href="../04-bootstrap/index.html">← Previous: Bootstrap</a><a href="../../index.html#work">Back to all five topics ↑</a></nav>
+    </main>
+    <footer class="demo-footer"><span>DIPUL POUDEL / CET138</span><span>JavaScript · DOM · array methods · localStorage · async states</span></footer>
+  </body>
+</html>

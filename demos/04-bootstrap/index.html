@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A responsive project and opportunity board demonstrating the Bootstrap framework and responsive grid.">
+    <title>Project bench — Bootstrap Demo</title>
+    <!-- Bootstrap supplies the grid and components; board.css adds local visual polish. -->
+    <link rel="stylesheet" href="assets/bootstrap.min.css">
+    <link rel="stylesheet" href="board.css">
+    <!-- The local Bootstrap bundle powers the responsive navbar, modal, and collapse. -->
+    <script src="assets/bootstrap.bundle.min.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to opportunities</a>
+    <!-- Responsive Bootstrap navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom" aria-label="Main navigation">
+      <div class="container py-2">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="../../index.html"><img class="brand-mark" src="../../assets/images/dipul-poudel-avatar.webp" alt="" width="36" height="36"><span>Project bench<small class="d-block fw-normal text-secondary">CET138 / Bootstrap demo</small></span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#boardNav" aria-controls="boardNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="boardNav">
+          <div class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <a class="nav-link" href="#opportunities">Opportunities</a>
+            <a class="nav-link" href="#grid-notes">Grid notes</a>
+            <a class="nav-link" href="../../index.html#bootstrap">← Portfolio</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main id="main">
+      <!-- Introductory alert uses Bootstrap's container, row, columns, and utilities. -->
+      <section class="container py-5">
+        <div class="row align-items-end g-4">
+          <div class="col-lg-8">
+            <p class="text-uppercase small fw-semibold letter-space text-secondary mb-2">04 / A RESPONSIVE PROJECT BOARD</p>
+            <h1 class="display-4 fw-semibold mb-3">Explore projects<br><span class="text-primary-emphasis">with Bootstrap.</span></h1>
+            <p class="lead text-secondary mb-0">Bootstrap brings layout and interface building blocks together. This board uses the framework's grid, responsive navbar, cards, badges, alerts and modal.</p>
+          </div>
+          <div class="col-lg-4">
+            <div class="alert alert-primary d-flex align-items-start gap-3 mb-0" role="note">
+              <span class="alert-symbol" aria-hidden="true">↗</span>
+              <div><strong>Bootstrap provides defaults.</strong><p class="mb-0 small">Use the framework for its conventions, then add only the custom details the interface needs.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Opportunity cards use responsive 12-column grid classes. -->
+      <section class="container pb-5" id="opportunities" aria-labelledby="opportunities-title">
+        <div class="d-flex flex-column flex-sm-row align-items-sm-end justify-content-between gap-3 mb-4">
+          <div><p class="text-uppercase small fw-semibold letter-space text-secondary mb-2">SAMPLE OPPORTUNITIES / 03</p><h2 class="h3 mb-0" id="opportunities-title">Three sample project opportunities</h2></div>
+          <span class="badge rounded-pill text-bg-success px-3 py-2">3 opportunities open</span>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-xl-4">
+            <article class="card opportunity-card h-100">
+              <div class="card-body d-flex flex-column p-4">
+                <div class="d-flex justify-content-between align-items-start mb-3"><span class="opportunity-mark mark-lime">01</span><span class="badge text-bg-light border">FRONTEND</span></div>
+                <h3 class="h5 card-title">Community garden map</h3><p class="card-text text-secondary">Help neighbours find shared growing spaces and seasonal workshops.</p>
+                <div class="d-flex flex-wrap gap-2 mb-4"><span class="badge rounded-pill skill-badge">HTML</span><span class="badge rounded-pill skill-badge">CSS</span><span class="badge rounded-pill skill-badge">Maps</span></div>
+                <div class="mt-auto d-flex justify-content-between align-items-center"><small class="text-secondary">Small team · 2–3 weeks</small><button class="btn btn-outline-dark btn-sm" type="button" data-bs-toggle="modal" data-bs-target="#opportunityModal" data-title="Community garden map" data-detail="Design an accessible map and clear listing cards for local growing spaces. Start with a static prototype; add real location data only with permission.">Details</button></div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-xl-4">
+            <article class="card opportunity-card h-100">
+              <div class="card-body d-flex flex-column p-4">
+                <div class="d-flex justify-content-between align-items-start mb-3"><span class="opportunity-mark mark-blue">02</span><span class="badge text-bg-light border">FULL STACK</span></div>
+                <h3 class="h5 card-title">Volunteer shift planner</h3><p class="card-text text-secondary">Make it simpler for a local group to coordinate weekly help.</p>
+                <div class="d-flex flex-wrap gap-2 mb-4"><span class="badge rounded-pill skill-badge">JavaScript</span><span class="badge rounded-pill skill-badge">API</span><span class="badge rounded-pill skill-badge">Forms</span></div>
+                <div class="mt-auto d-flex justify-content-between align-items-center"><small class="text-secondary">Pair project · 4 weeks</small><button class="btn btn-outline-dark btn-sm" type="button" data-bs-toggle="modal" data-bs-target="#opportunityModal" data-title="Volunteer shift planner" data-detail="Build a focused flow for browsing open shifts and submitting an interest form. Protect personal details and validate submissions on the server in a production build.">Details</button></div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-xl-4">
+            <article class="card opportunity-card h-100">
+              <div class="card-body d-flex flex-column p-4">
+                <div class="d-flex justify-content-between align-items-start mb-3"><span class="opportunity-mark mark-peach">03</span><span class="badge text-bg-light border">DATA / UI</span></div>
+                <h3 class="h5 card-title">Repair café directory</h3><p class="card-text text-secondary">Connect people with practical repair skills and nearby events.</p>
+                <div class="d-flex flex-wrap gap-2 mb-4"><span class="badge rounded-pill skill-badge">Bootstrap</span><span class="badge rounded-pill skill-badge">Search</span><span class="badge rounded-pill skill-badge">UX</span></div>
+                <div class="mt-auto d-flex justify-content-between align-items-center"><small class="text-secondary">Independent · flexible</small><button class="btn btn-outline-dark btn-sm" type="button" data-bs-toggle="modal" data-bs-target="#opportunityModal" data-title="Repair café directory" data-detail="Create a searchable directory with clear categories and opening details. Use responsive cards and test keyboard navigation alongside mouse interaction.">Details</button></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Grid annotations and a Bootstrap collapse component -->
+      <section class="container pb-5" id="grid-notes" aria-labelledby="grid-notes-title">
+        <div class="grid-note-panel p-4 p-md-5">
+          <div class="row g-4 align-items-start">
+            <div class="col-lg-4"><p class="text-uppercase small fw-semibold letter-space text-secondary mb-2">UNDER THE GRID</p><h2 class="h3" id="grid-notes-title">Bootstrap's 12-column grid</h2></div>
+            <div class="col-lg-8">
+              <p class="text-secondary">Each card column is <code>.col-12.col-md-6.col-xl-4</code>: full width below <code>md</code> (768px), half width from <code>md</code>, and one-third from <code>xl</code> (1200px). The navbar collapses below <code>lg</code> (992px).</p>
+              <div class="row g-2 text-center mb-3" role="group" aria-label="Twelve-column grid illustration">
+                <div class="col-4"><div class="grid-cell">4 / 12</div></div><div class="col-4"><div class="grid-cell">4 / 12</div></div><div class="col-4"><div class="grid-cell">4 / 12</div></div>
+                <div class="col-8"><div class="grid-cell grid-cell-alt">8 / 12</div></div><div class="col-4"><div class="grid-cell">4 / 12</div></div>
+              </div>
+              <dl class="framework-class-notes">
+                <div><dt><code>.container</code> + <code>.row</code></dt><dd>Bootstrap constrains page width and aligns the grid columns.</dd></div>
+                <div><dt><code>.col-12 .col-md-6 .col-xl-4</code></dt><dd>Bootstrap changes each card’s span at its responsive breakpoints.</dd></div>
+                <div><dt><code>.g-4 .d-flex .gap-2</code></dt><dd>Bootstrap utilities supply gutters, alignment and spacing.</dd></div>
+                <div><dt><code>board.css</code></dt><dd>Custom CSS only polishes the card border, portrait and accent colors; it does not recreate the grid.</dd></div>
+              </dl>
+              <div class="d-flex flex-wrap gap-2"><button class="btn btn-primary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#customization" aria-expanded="false" aria-controls="customization">Show customization notes</button><a class="btn btn-link btn-sm" href="../05-javascript/index.html">Continue to JavaScript →</a></div>
+              <div class="collapse mt-3" id="customization"><div class="card card-body small text-secondary">Bootstrap supplies layout and component defaults; this demo adds a small local stylesheet for its color, spacing and card details. Keep custom rules scoped so framework components remain predictable.</div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <nav class="container pb-4 demo-pagination" aria-label="Other demonstrations"><a href="../03-css/index.html">← Previous: pure CSS</a><a href="../05-javascript/index.html">Next: JavaScript tracker →</a></nav>
+    </main>
+    <!-- Details modal is populated from the selected card's data attributes. -->
+    <div class="modal fade" id="opportunityModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+        <div class="modal-header"><h2 class="modal-title fs-5" id="modalTitle">Opportunity details</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+        <div class="modal-body" id="modalDetail"></div>
+        <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button><a class="btn btn-primary" href="../../index.html#bootstrap">Back to portfolio</a></div>
+      </div></div>
+    </div>
+    <footer class="container py-3 d-flex justify-content-between gap-3 small text-secondary border-top"><span>DIPUL POUDEL / CET138</span><span>Bootstrap 5.3.3 · Local framework files</span></footer>
+    <!-- Reads the selected opportunity details and updates the modal text. -->
+    <script src="board.js" defer></script>
+  </body>
+</html>

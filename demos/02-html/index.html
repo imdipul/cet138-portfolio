@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A semantic HTML5 project brief with accessible form controls, data table and markup guide.">
+    <title>Project brief — Semantic HTML Demo</title>
+    <link rel="stylesheet" href="../../assets/css/demo-base.css">
+    <link rel="stylesheet" href="html-demo.css">
+    <script src="html-demo.js" defer></script>
+  </head>
+  <body>
+    <!-- Shared demo identity and links to the portfolio and page sections -->
+    <header class="demo-header">
+      <a class="demo-brand" href="../../index.html"><img class="brand-mark" src="../../assets/images/dipul-poudel-avatar.webp" alt="" width="34" height="34"> DIPUL POUDEL <span class="brand-divider">/</span> CET138</a>
+      <nav class="header-links" aria-label="Demo navigation"><a href="#brief">Project brief</a><a href="#request-form">Submit an idea</a><a class="back-link" href="../../index.html#html">← Portfolio</a></nav>
+    </header>
+    <main class="demo-main">
+      <div class="demo-eyebrow"><span>DEMO 02</span><span>STRUCTURE / MEANING / ACCESS</span></div>
+      <section class="html-hero" aria-labelledby="html-title">
+        <div><p class="label">A SEMANTIC HTML5 PAGE</p><h1 id="html-title">Semantic HTML<br><em>describes the page.</em></h1>
+          <p class="lead">Semantic elements describe the role of content. That gives people, browsers and assistive technologies a more useful map of the page.</p>
+        </div>
+        <!-- Figure and caption demonstrate semantic media markup. -->
+        <figure class="brief-figure">
+          <div class="figure-art" role="img" aria-label="Abstract architectural sketch with overlapping blocks and a path">
+            <span class="figure-sun"></span><span class="figure-block block-one"></span><span class="figure-block block-two"></span><span class="figure-path"></span>
+          </div>
+          <figcaption><span>FIG. 02</span> Semantic markup describes page content.</figcaption>
+        </figure>
+      </section>
+      <!-- Article and complementary aside separate the brief from supporting context. -->
+      <div class="html-layout">
+        <article class="project-article" id="brief">
+          <p class="label">PROJECT BRIEF / 01</p>
+          <h2>Project brief: a community workspace.</h2>
+          <p>Every project starts with a clear problem. This small project board is an exercise in turning an idea into a brief, then presenting the information in a way that people can scan and act on.</p>
+          <h3>What a good brief answers</h3>
+          <ul class="brief-list"><li><span>01</span> Who is this for?</li><li><span>02</span> What should it help them do?</li><li><span>03</span> How will we know it works?</li></ul>
+          <details class="markup-guide" open>
+            <summary>Semantic map — element and purpose</summary>
+            <dl class="guide-content semantic-map">
+              <dt><code>&lt;header&gt;</code></dt><dd>Names the page; exposes a banner landmark.</dd>
+              <dt><code>&lt;nav&gt;</code></dt><dd>Groups links so landmark navigation can find them.</dd>
+              <dt><code>&lt;main&gt;</code></dt><dd>Marks the page’s unique primary content.</dd>
+              <dt><code>&lt;section&gt;</code></dt><dd>Groups a topic under its own heading.</dd>
+              <dt><code>&lt;article&gt;</code></dt><dd>Contains a self-contained project brief.</dd>
+              <dt><code>&lt;aside&gt;</code></dt><dd>Separates supporting context from the main brief.</dd>
+              <dt><code>&lt;footer&gt;</code></dt><dd>Groups closing information for the page.</dd>
+              <dt><code>&lt;label for="name"&gt;</code></dt><dd>Programmatically names the matching input and enlarges its click target.</dd>
+              <dt><code>&lt;fieldset&gt; / &lt;legend&gt;</code></dt><dd>Names related controls as one form group.</dd>
+              <dt><code>&lt;th scope="col"&gt;</code></dt><dd>Associates each data column with its header.</dd>
+              <dt><code>&lt;h1&gt; → &lt;h2&gt; → &lt;h3&gt;</code></dt><dd>Creates an ordered outline for scanning and assistive navigation.</dd>
+            </dl>
+          </details>
+        </article>
+        <aside class="related-note" aria-labelledby="aside-title">
+          <span class="aside-index">A / RELATED NOTE</span>
+          <h2 id="aside-title">Separate structure from presentation.</h2>
+          <p>Choose each element for its purpose and style it with CSS; the result is easier to navigate and maintain.</p>
+          <a href="#request-form">Try the brief form ↓</a>
+        </aside>
+      </div>
+
+      <!-- Accessible data table: caption, column headers, and row headers. -->
+      <section class="data-section" aria-labelledby="data-title">
+        <div class="section-heading"><div><p class="label">SAMPLE CONTENT / 02</p><h2 id="data-title">Project status</h2></div><p>A real data table, with a caption and header scopes.</p></div>
+        <div class="table-wrap">
+          <table>
+            <caption>Example projects and their current stage</caption>
+            <thead><tr><th scope="col">Project</th><th scope="col">Focus</th><th scope="col">Status</th><th scope="col">Next step</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Portfolio site</th><td>Responsive design</td><td><span class="status-tag status-active">In progress</span></td><td>Check keyboard flow</td></tr>
+              <tr><th scope="row">Task tracker</th><td>JavaScript state</td><td><span class="status-tag status-plan">Planned</span></td><td>Model task data</td></tr>
+              <tr><th scope="row">API explorer</th><td>Request lifecycle</td><td><span class="status-tag status-review">Review</span></td><td>Test error states</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Native validation with explicit labels, field groups, and help-text relationships. -->
+      <section class="form-section" id="request-form" aria-labelledby="form-title">
+        <div class="form-intro"><p class="label">FORM STRUCTURE / 03</p><h2 id="form-title">Submit a project idea.</h2><p>Native HTML constraints help prevent incomplete submissions. Try submitting an empty form to see the browser's built-in checks.</p>
+          <ul class="form-points"><li>Explicit labels name each field.</li><li>Required and length rules are native attributes.</li><li>Help text is connected with <code>aria-describedby</code>.</li></ul>
+        </div>
+        <form class="idea-form" id="idea-form">
+          <fieldset>
+            <legend>About you</legend>
+            <div class="field-grid">
+              <div class="field"><label for="name">Your name <span aria-hidden="true">*</span></label><input id="name" name="name" autocomplete="name" required minlength="2" maxlength="60" aria-describedby="name-help"><small id="name-help">Use at least two characters.</small></div>
+              <div class="field"><label for="email">Email address <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-help"><small id="email-help">A valid email format is required.</small></div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Project idea</legend>
+            <div class="field"><label for="project-title">Working title <span aria-hidden="true">*</span></label><input id="project-title" name="title" required minlength="3" maxlength="80" aria-describedby="title-help"><small id="title-help">Keep it between 3 and 80 characters.</small></div>
+            <div class="field"><label for="project-type">What are you building?</label><select id="project-type" name="type"><option>Portfolio website</option><option>Small web application</option><option>Learning project</option></select></div>
+            <fieldset class="priority-set"><legend>Priority</legend>
+              <div class="choice-row"><label><input type="radio" name="priority" value="Low" checked> Low</label><label><input type="radio" name="priority" value="Medium"> Medium</label><label><input type="radio" name="priority" value="High"> High</label></div>
+            </fieldset>
+            <div class="field"><label for="summary">One-sentence summary</label><textarea id="summary" name="summary" rows="3" maxlength="240" aria-describedby="summary-help"></textarea><small id="summary-help">Optional. Up to 240 characters.</small></div>
+          </fieldset>
+          <button class="submit-button" type="submit">Preview project brief <span aria-hidden="true">↗</span></button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          <p class="fine-note">This form demonstrates HTML validation. It does not send or store your information.</p>
+        </form>
+      </section>
+      <nav class="demo-pagination" aria-label="Other demonstrations"><a href="../01-fullstack/index.html">← Previous: full stack</a><a href="../03-css/index.html">Next: CSS layout <span aria-hidden="true">→</span></a></nav>
+    </main>
+    <footer class="demo-footer"><span>DIPUL POUDEL / CET138</span><span>Semantic HTML · native validation · accessible relationships</span></footer>
+  </body>
+</html>

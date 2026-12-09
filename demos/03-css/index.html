@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Pure CSS layout demonstration using Grid, Flexbox, custom properties, box sizing and responsive media queries.">
+    <title>Layout study — Pure CSS Demo</title>
+    <!-- This standalone CSS lesson uses its own stylesheet and no framework. -->
+    <link rel="stylesheet" href="layout.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to layout study</a>
+    <!-- Site identity and in-page navigation -->
+    <header class="masthead">
+      <a class="identity" href="../../index.html"><img class="identity-mark" src="../../assets/images/dipul-poudel-avatar.webp" alt="" width="36" height="36"><span>DIPUL POUDEL <small>CSS STUDY / 03</small></span></a>
+      <nav aria-label="Page navigation"><a href="#layout">Layout</a><a href="#box-model">Box model</a><a href="../../index.html#css">Portfolio ↗</a></nav>
+    </header>
+    <main id="main">
+      <!-- Introduction and responsive viewport indicator -->
+      <section class="intro" aria-labelledby="page-title">
+        <p class="overline"><span class="live-dot"></span> CSS ONLY / NO FRAMEWORK</p>
+        <h1 id="page-title">CSS layout<br><em>from page to component.</em></h1>
+        <p class="intro-copy">A sample responsive project board styled with custom CSS. Its cards use illustrative content, not a live project feed. Resize the browser, tab through the controls and open the notes to see the rules at work.</p>
+        <div class="viewport-readout"><span>VIEWPORT MODE</span><strong class="viewport-label"></strong><span class="readout-rule"></span><span>GRID + FLEX</span></div>
+      </section>
+
+      <!-- Grid page layout, Flexbox components, and interactive design notes -->
+      <section class="workbench" id="layout" aria-labelledby="workbench-title">
+        <div class="section-top"><div><p class="overline">01 / PAGE STRUCTURE</p><h2 id="workbench-title">The CSS workbench</h2></div><p class="section-note">The outer layout uses CSS Grid. Items inside each project card use Flexbox.</p></div>
+        <div class="dashboard">
+          <aside class="rail" aria-label="Project board categories">
+            <p class="rail-label">WORKSPACE</p>
+            <a class="rail-link is-current" href="#projects"><span>▦</span> Projects <b>03</b></a>
+            <a class="rail-link" href="#tokens"><span>◉</span> Design notes</a>
+            <div class="rail-bottom"><img class="avatar" src="../../assets/images/dipul-poudel-avatar.webp" alt="" width="30" height="30"><span>Dipul Poudel<small>Student developer</small></span></div>
+          </aside>
+          <div class="board" id="projects">
+            <div class="board-heading"><div><p class="overline">YOUR PRACTICE SPACE</p><h3>Example projects</h3></div><a class="add-link" href="#tokens">+ New note</a></div>
+            <div class="project-grid">
+              <article class="project-card card-feature">
+                <div class="card-top"><span class="project-icon icon-lime">01</span><span class="pill">IN PROGRESS</span></div>
+                <div class="card-body"><h4>Portfolio refresh</h4><p>Bring five module ideas together in one clear, responsive experience.</p></div>
+                <div class="card-foot"><img class="tiny-avatar" src="../../assets/images/dipul-poudel-avatar.webp" alt="Dipul Poudel" width="20" height="20"><span>Updated today</span><a href="#tokens" aria-label="Read the portfolio refresh design notes">↗</a></div>
+              </article>
+              <article class="project-card">
+                <div class="card-top"><span class="project-icon icon-blue">02</span><span class="pill pill-muted">PLANNED</span></div>
+                <div class="card-body"><h4>Weather dashboard</h4><p>A compact exercise in presenting changing information.</p></div>
+                <div class="card-foot"><img class="tiny-avatar" src="../../assets/images/dipul-poudel-avatar.webp" alt="Dipul Poudel" width="20" height="20"><span>Updated yesterday</span><a href="#tokens" aria-label="Read the weather dashboard design notes">↗</a></div>
+              </article>
+              <article class="project-card">
+                <div class="card-top"><span class="project-icon icon-peach">03</span><span class="pill pill-review">REVIEW</span></div>
+                <div class="card-body"><h4>Task tracker</h4><p>Manage small tasks with a useful set of browser interactions.</p></div>
+                <div class="card-foot"><img class="tiny-avatar" src="../../assets/images/dipul-poudel-avatar.webp" alt="Dipul Poudel" width="20" height="20"><span>Updated this week</span><a href="#tokens" aria-label="Read the task tracker design notes">↗</a></div>
+              </article>
+            </div>
+            <details class="layout-note" id="tokens">
+              <summary>Inspect the design tokens and interaction states</summary>
+              <div><p><strong>Custom properties:</strong> the page reuses color, spacing and radius values such as <code>--paper</code>, <code>--space-2</code> and <code>--card-radius</code>.</p><p><strong>Pointer and keyboard:</strong> cards lift on hover; links and controls receive a visible <code>:focus-visible</code> outline.</p></div>
+            </details>
+          </div>
+        </div>
+        <div class="layout-explainer">
+          <article>
+            <p class="overline">GRID / TWO DIMENSIONS</p>
+            <h3>Place page regions on tracks</h3>
+            <p><code>.dashboard</code> uses <code>grid-template-columns: 218px minmax(0, 1fr)</code> to place the rail and board across columns. Choose Grid when both rows and columns—or named page areas—matter.</p>
+          </article>
+          <article>
+            <p class="overline">FLEXBOX / ONE DIMENSION</p>
+            <h3>Align items along one axis</h3>
+            <p><code>.board-heading</code> and <code>.card-foot</code> use Flexbox to align controls in a row. Choose Flexbox when the main job is distributing or aligning items in one direction.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Worked content-box and border-box dimensions -->
+      <section class="box-section" id="box-model" aria-labelledby="box-title">
+        <div class="section-top"><div><p class="overline">02 / THE BOX MODEL</p><h2 id="box-title">How box sizing changes measured width</h2></div><p class="section-note">Both examples declare 220px width, 16px padding, 4px borders and 24px margins. The formula below separates element width from layout space.</p></div>
+        <div class="box-examples">
+          <article class="box-example">
+            <div class="box-label"><strong>content-box</strong><code>box-sizing: content-box</code></div>
+            <div class="measure-stage"><div class="measure content-measure"><span>220px content width</span></div></div>
+            <dl class="box-math"><div><dt>Border-box width</dt><dd>220 + (16 × 2) + (4 × 2) = <strong>260px</strong></dd></div><div><dt>Including 24px margins</dt><dd>260 + (24 × 2) = <strong>308px</strong></dd></div></dl>
+          </article>
+          <article class="box-example">
+            <div class="box-label"><strong>border-box</strong><code>box-sizing: border-box</code></div>
+            <div class="measure-stage"><div class="measure border-measure"><span>220px total width</span></div></div>
+            <dl class="box-math"><div><dt>Content width</dt><dd>220 − (16 × 2) − (4 × 2) = <strong>180px</strong></dd></div><div><dt>Including 24px margins</dt><dd>220 + (24 × 2) = <strong>268px</strong></dd></div></dl>
+          </article>
+        </div>
+        <p class="math-note">With 16px padding and 4px borders on both sides, content-box adds 40px to 220px, giving a 260px border-box width. The 268px figure is the border-box element plus its two 24px margins.</p>
+      </section>
+
+      <!-- Selector specificity, source order, and inline-style comparison -->
+      <section class="cascade-section" aria-labelledby="cascade-title">
+        <div class="section-top"><div><p class="overline">03 / CASCADE &amp; SPECIFICITY</p><h2 id="cascade-title">Which color wins—and why?</h2></div><p class="section-note">The samples below use real conflicting CSS rules. Compare specificity first; source order breaks ties.</p></div>
+        <div class="cascade-grid">
+          <div class="cascade-preview-card cascade-demo">
+            <p class="cascade-preview" id="cascade-preview">The ID selector wins; its later duplicate wins by source order.</p>
+            <p class="inline-preview" style="color: #795b9f;">An inline color outranks normal stylesheet selectors.</p>
+          </div>
+          <ol class="specificity-list">
+            <li><code>:where(.cascade-demo) p</code><span>0–0–1 · type selector</span></li>
+            <li><code>.cascade-preview</code><span>0–1–0 · class selector</span></li>
+            <li><code>#cascade-preview</code><span>1–0–0 · ID selector</span></li>
+            <li><code>style="color: …"</code><span>inline style · outranks normal author rules</span></li>
+          </ol>
+        </div>
+        <p class="cascade-note">The two ID rules in <code>layout.css</code> have equal specificity, so the later declaration wins. Prefer reusable classes and low-specificity selectors in production; save inline styles for exceptional, data-driven values. Avoid <code>!important</code> as a routine override because it obscures the cascade.</p>
+      </section>
+      <!-- Responsive breakpoint behavior and modern CSS features -->
+      <section class="responsive-note" aria-label="Responsive layout explanation"><span class="overline">04 / RESPONSIVE RULES</span><p><code>@media (max-width: 900px)</code> moves the rail above the board; <code>@media (max-width: 600px)</code> stacks cards. Resize to see the viewport label change. The layout also uses <code>rem</code>, percentages, <code>clamp()</code>, custom properties and visible <code>:focus-visible</code> states.</p></section>
+      <!-- Links to the adjacent module demonstrations -->
+      <nav class="demo-pagination" aria-label="Other demonstrations"><a href="../02-html/index.html">← Previous: semantic HTML</a><a href="../04-bootstrap/index.html">Next: Bootstrap grid <span aria-hidden="true">→</span></a></nav>
+    </main>
+    <!-- Portfolio attribution -->
+    <footer><span>DIPUL POUDEL / CET138</span><span>Grid · Flexbox · custom properties · media queries</span></footer>
+  </body>
+</html>

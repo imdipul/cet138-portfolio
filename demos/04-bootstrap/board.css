@@ -1,0 +1,35 @@
+/* Small local refinements; Bootstrap retains responsibility for layout and components. */
+body { background: #f7f7f4; color: #20231f; }
+.skip-link { position: absolute; z-index: 1090; top: .5rem; left: .5rem; padding: .6rem 1rem; transform: translateY(-150%); background: #20231f; color: white; }
+.skip-link:focus { transform: translateY(0); }
+.brand-mark { width: 36px; height: 36px; display: block; flex: none; border-radius: 50%; object-fit: cover; object-position: center 43%; }
+.navbar-brand { font-size: .93rem; font-weight: 700; }
+.navbar-brand small { font-size: .66rem; }
+.letter-space { letter-spacing: .1em; font-size: .65rem; }
+/* Opportunity-card accents and the framework-grid illustration */
+.opportunity-card { border-color: #e2e2dc; border-radius: .2rem; transition: transform 160ms ease, box-shadow 160ms ease; }
+.opportunity-card:hover { transform: translateY(-4px); box-shadow: 0 1rem 2rem rgb(24 27 23 / 8%); }
+.opportunity-mark { width: 42px; height: 42px; display: grid; place-items: center; font: .67rem 'SFMono-Regular', Consolas, monospace; }
+.mark-lime { background: #e2f4a8; }
+.mark-blue { background: #e6eaff; color: #4058b5; }
+.mark-peach { background: #f5e1d2; color: #845637; }
+.skill-badge { background: #f1f1ec; color: #53564e; font-weight: 500; }
+.alert-symbol { font-size: 1.25rem; line-height: 1; }
+.grid-note-panel { border: 1px solid #e2e2dc; background: #fff; }
+.grid-cell { min-height: 42px; display: grid; place-items: center; background: #e7ebfa; color: #3a4a91; font: .68rem 'SFMono-Regular', Consolas, monospace; }
+.grid-cell-alt { background: #e9f2d4; color: #455320; }
+.framework-class-notes { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin: 0 0 1rem; }
+.framework-class-notes > div { padding: .65rem .75rem; background: #f7f7f4; }
+.framework-class-notes dt { margin-bottom: .2rem; font-size: .72rem; font-weight: 600; }
+.framework-class-notes dd { margin: 0; color: #62645d; font-size: .69rem; }
+.framework-class-notes code { font-size: .67rem; }
+/* Pagination and the one local small-screen adjustment */
+.demo-pagination { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid #deded7; text-decoration: none; }
+.demo-pagination a { color: #34372f; font-size: .78rem; text-decoration: none; }
+.demo-pagination a:hover { color: #4058b5; text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+@media (max-width: 576px) {
+  .framework-class-notes { grid-template-columns: 1fr; }
+}
