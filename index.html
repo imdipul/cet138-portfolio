@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en-GB" data-theme="light" data-bs-theme="light" data-page="index">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Dipul Poudel | Junior Full Stack Developer</title>
+  <meta name="description" content="I’m a junior full stack developer. Explore five web projects inspired by Sunderland, from a cinema booking system to a poster design tool.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="vendor/sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try {
+      const preference = new URLSearchParams(location.search).get('theme') || localStorage.getItem('dipul.v2.theme');
+      if (preference === 'dark') document.documentElement.dataset.theme = document.documentElement.dataset.bsTheme = 'dark';
+    } catch {}
+  </script>
+  
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/home.css">
+  <script defer src="assets/badge.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body id="top">
+  <a class="jump" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="frame bar">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="46" height="37">Dipul Poudel</a>
+      <nav id="nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="stack.html">Full Stack</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="bootstrap.html">Bootstrap</a>
+        <a href="javascript.html">JavaScript</a>
+      </nav>
+      <div class="bar-controls">
+        <button type="button" id="sound" aria-pressed="false" aria-label="Click sounds" title="Enable click sounds"><svg class="ico i-mute" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 5 9H2v6h3l6 5zM16 9l6 6m0-6-6 6"/></svg><svg class="ico i-sound" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 5 9H2v6h3l6 5zM15 8q4 4 0 8M18 5q7 7 0 14"/></svg></button>
+        <button type="button" id="theme" aria-pressed="false" aria-label="Dark mode" title="Switch to dark mode"><svg class="ico i-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.2A9 9 0 0 1 10.8 3a9 9 0 1 0 10.1 10.2Z"/></svg><svg class="ico i-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0"/></svg></button>
+        <button type="button" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation"><svg class="ico i-hamburger" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ico i-x" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14m0-14L5 19"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <noscript><p class="frame">Enable JavaScript to try the interactive projects and change the theme.</p></noscript>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="welcome">
+      <div class="frame hero-wrap">
+        <div class="intro">
+          <h1 id="welcome">Hi, I’m <span>Dipul.<svg viewBox="0 0 276 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 19Q97 -3 205 5Q242 7 271 13Q247 12 220 12Q121 6 5 23Q1 22 4 19Z" fill="currentColor"/></svg></span></h1>
+          <p class="role">Junior Full Stack Developer</p>
+          <p class="summary">I build web apps from the interface to the API. My latest projects take you to Sunderland, where you can book a cinema seat, plan a day out or design a coastal poster.</p>
+          <div class="hero-actions">
+            <a href="#work" class="primary">View my work <svg class="ico i-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+            <button class="about-btn" type="button" id="about-button" aria-controls="pass" aria-pressed="false"><svg class="ico i-user" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-1a6 6 0 0 0-6-6h-4a6 6 0 0 0-6 6v1M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg><span>About me</span></button>
+          </div>
+        </div>
+        <div class="lanyard" id="lanyard">
+          <div class="hanger">
+            <div class="webbing" aria-hidden="true"><span><svg class="ico i-code" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14.5 4l-5 16"/></svg></span></div>
+            <div class="buckle" aria-hidden="true"></div>
+            <div class="hook" aria-hidden="true"></div>
+            <button id="pass" type="button" aria-label="Flip Dipul’s developer badge" aria-pressed="false" aria-describedby="pass-help">
+              <span class="pass-body">
+                <span class="face front">
+                  <span class="lanyard-slot"></span>
+                  <span class="picture">
+                    <img fetchpriority="high" draggable="false" src="assets/dipul.webp" width="800" height="800" alt="Dipul Poudel wearing a white suit">
+                  </span>
+                  <span class="signed">Dipul Poudel</span>
+                  <span class="seal"><svg class="ico i-code" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14.5 4l-5 16"/></svg></span>
+                </span>
+                <span class="face reverse" aria-hidden="true">
+                  <span class="lanyard-slot"></span>
+                  <span class="badge-title"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 40" fill="#2854ea"><path fill-rule="evenodd" d="M16 18a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm5-16h8L22 34h-7l.26-1.22A11 11 0 1 1 18.8 12Z" transform="translate(-2)"/><path fill-rule="evenodd" d="M16 18a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm5-16h8L22 34h-7l.26-1.22A11 11 0 1 1 18.8 12Z" transform="translate(52 40) rotate(180)"/></svg><b>About me</b></span>
+                  <span>I’m Dipul Poudel. I’m looking for a junior role where I can work on both sides of a web application.</span>
+                  <span>I like tackling the details that people notice, from a form that explains a mistake to a booking system that protects the last seat.</span>
+                  <span class="badge-bottom"><span class="bars"></span>bj28pe</span>
+                </span>
+              </span>
+            </button>
+          </div>
+          <span class="drag-note" id="pass-help">Drag or flip
+            <svg fill="none" viewBox="0 0 79 60" aria-hidden="true"><path d="M71 3C69 31 48 46 39 26C33 11 55 6 49 25C45 42 28 49 7 48M21 37L5 48L20 56" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span role="status" class="sr-only" id="about-voice"></span>
+        </div>
+      </div>
+    </section>
+    <section class="frame demos" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title">Selected projects</h2>
+        <div class="views" role="group" aria-label="Project layout">
+          <button type="button" data-view="grid" aria-label="Gallery view" title="Gallery view" aria-pressed="true"><svg class="ico i-grid" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h5l1 1v5l-1 1H4L3 9V4zM15 3h5l1 1v5l-1 1h-5l-1-1V4zM4 14h5l1 1v5l-1 1H4l-1-1v-5zM15 14h5l1 1v5l-1 1h-5l-1-1v-5z"/></svg></button>
+          <button type="button" data-view="list" aria-label="List view" title="List view" aria-pressed="false"><svg class="ico i-list" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5h13M8 12h13M8 19h13M3 5h.1M3 12h.1M3 19h.1"/></svg></button>
+        </div>
+      </div>
+      <div class="project-grid">
+        <a class="project" data-project="stack" href="stack.html">
+          <div class="artwork" aria-hidden="true"><img class="cover cinema" src="assets/cinema.jpg" alt="" width="1080" height="1620">
+            <span class="cinema-title">Wearside <span>Cinema</span></span>
+</div>
+          <div class="project-info">
+            <h3>Wearside Cinema</h3>
+            <p>Choose cinema seats and trace a booking through the API.</p>
+          </div>
+          <span class="project-tech">Full stack development</span>
+        </a>
+        <a class="project" data-project="html" href="html.html">
+          <div class="artwork" aria-hidden="true">
+<div class="pass-poster">
+              <div class="paper-pass"><span class="ticket-top">Sunderland <span>Campus workshop</span></span><span class="ticket-title">Semantic HTML</span><span class="ticket-detail">St Peter’s Library <b>10:00</b></span></div>
+              <div class="ticket-stub"><span>ADMIT ONE</span><span class="bars"></span></div>
+            </div>
+</div>
+          <div class="project-info">
+            <h3>Campus Pass</h3>
+            <p>Personalise a workshop ticket and add the event to your calendar.</p>
+          </div>
+          <span class="project-tech">HTML</span>
+        </a>
+        <a class="project" data-project="css" href="css.html">
+          <div class="artwork" aria-hidden="true">
+<img class="cover beach" loading="lazy" src="assets/pier.jpg" alt="" width="1200" height="2135">
+            <span class="greeting">Greetings from<br><b>Roker Pier</b></span>
+            <span class="stamp"><img alt="" loading="lazy" src="assets/places/roker.svg"></span>
+</div>
+          <div class="project-info">
+            <h3>Responsive Postcards</h3>
+            <p>Resize a coastal postcard and inspect its layout rules.</p>
+          </div>
+          <span class="project-tech">CSS</span>
+        </a>
+        <a class="project" data-project="bootstrap" href="bootstrap.html">
+          <div class="artwork" aria-hidden="true">
+<img class="cover resort" loading="lazy" src="assets/places/seaburn.svg" alt="">
+            <span class="trail"><svg viewBox="0 0 530 250" fill="none"><path d="M-10 131C77 38 154 32 162 91C178 192 302 218 366 145S490 58 545 96" stroke="#10284c" stroke-width="4" stroke-dasharray="9 7"/><path d="M162 93Q122 57 144 36A25 25 0 0 1 180 36Q202 57 162 93Z" fill="#f64932" stroke="#fff" stroke-width="3"/><circle cx="162" cy="54" r="9" fill="#fff"/><circle cx="366" cy="145" r="10" fill="#142c55" stroke="#fff" stroke-width="4"/></svg></span>
+</div>
+          <div class="project-info">
+            <h3>Sunderland Explorer</h3>
+            <p>Map a day out, check the forecast and save an itinerary.</p>
+          </div>
+          <span class="project-tech">Bootstrap Framework</span>
+        </a>
+        <a class="project" data-project="javascript" href="javascript.html">
+          <div class="artwork" aria-hidden="true">
+<span class="posters">
+              <span class="print sunset">Roker<img loading="lazy" src="assets/places/roker.svg" alt=""></span>
+              <span class="print waves">Seaburn<img loading="lazy" src="assets/places/seaburn.svg" alt=""></span>
+              <span class="print hills">Penshaw<img loading="lazy" src="assets/places/penshaw.svg" alt=""></span>
+            </span></div>
+          <div class="project-info">
+            <h3>Coast Studio</h3>
+            <p>Create a travel poster with a hand-drawn coastline and moving waves.</p>
+          </div>
+          <span class="project-tech">JavaScript</span>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot">
+    <div class="frame">
+      <span>© 2026 Dipul Poudel</span>
+      <button type="button" data-open="credits">Credits</button>
+      <a href="#top">Back to top <svg class="ico i-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3M5 10l7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="credits" aria-labelledby="credits-title">
+    <button class="round close-d" type="button" data-close aria-label="Close credits"><svg class="ico i-x" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14m0-14L5 19"/></svg></button>
+    <h2 id="credits-title">Credits</h2>
+    <p>Portfolio by Dipul Poudel <span class="credit-id">(bj28pe)</span></p>
+    <p>The cinema photo is by <a href="https://unsplash.com/photos/empty-red-theater-seats-in-a-dimly-lit-room-KpKgomczSfM">Christine Zhang</a> and the seafront photo is by <a href="https://unsplash.com/photos/lighthouse-on-a-pier-in-the-ocean-1kx35BJtwOE">Martin Lea</a> on Unsplash.</p>
+    <p><a href="https://commons.wikimedia.org/wiki/File:St_Peter%27s_Library,_University_of_Sunderland,_St_Peter%27s_Campus_-_geograph.org.uk_-_2194468.jpg">St Peter’s Library</a> by Andrew Curtis, available under <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</p>
+    <p>I used Bootstrap, Prism, QRCode.js, DM Sans and Caveat. Forecast data comes from <a href="https://open-meteo.com/">Open-Meteo</a>.</p>
+  </dialog>
+  <div role="status" class="notice" id="notice"></div>
+</body>
+</html>

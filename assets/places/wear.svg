@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="720" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="sea" x2=".95" y2=".25"><stop stop-color="#b9e8ef"/><stop offset=".72" stop-color="#91d9e8"/><stop offset="1" stop-color="#63bed8"/></linearGradient>
+    <linearGradient id="land" x2=".6" y2="1"><stop stop-color="#e9edc9"/><stop offset="1" stop-color="#f8eac7"/></linearGradient>
+    <linearGradient id="park" x2=".3" y2=".94"><stop stop-color="#badc9b"/><stop offset="1" stop-color="#9aca9d"/></linearGradient>
+    <pattern id="wave" width="95" height="85" patternUnits="userSpaceOnUse">
+      <path d="M4 10q6 4 12 0q6 4 12 0M31 26h16m8 37h26M13 66h8m42-28q4 3 8 0q4 3 8 0" fill="none" stroke="#fff" stroke-opacity=".44" stroke-width="1.4" stroke-linecap="round"/>
+    </pattern>
+    <pattern id="block" width="48" height="51" patternUnits="userSpaceOnUse" patternTransform="rotate(-22)">
+      <rect x="0" y="0" width="44" height="47" fill="#edd8bc" rx="4"/>
+      <path stroke="#fff9e6" stroke-width="2" fill="none" d="M-2 23h48M18 -1v24M32 23v27"/>
+      <path fill="#e8caa6" d="M22 4h17v12H22zM4 28h24v13H4z"/>
+    </pattern>
+    <pattern id="grove" width="62" height="64" patternUnits="userSpaceOnUse">
+      <path fill="#74af81" d="M6 13q6-10 12 0q-6-4-12 0M35 36q5-8 10 0q-5-3-10 0M19 49q8-9 13 0q-7-5-13 0"/>
+    </pattern>
+    <path id="shore" d="M-20-20H494C451 70 510 68 492 95Q480 120 504 153Q518 177 501 203L531 218L525 235L555 258L530 283C555 297 530 325 552 352Q573 362 558 400Q547 422 603 500H-20Z"/>
+    <path id="parks" d="M-10-10H188C184 37 120 28 103 64S52 141-5 132ZM-10 161C103 122 186 197 265 122Q304 122 284 152Q239 196 210 205Q143 231 186 264C213 298 298 257 331 354Q355 399 432 370Q529 365 511 490H-10Z"/>
+    <path id="river" d="M-15 233C82 160 88 225 180 180C241 151 303 236 343 221Q405 193 456 228Q495 253 554 220"/>
+    <path id="roads" d="M-5 44Q171 96 252 188C327 264 374 246 434 325L542 482M380-5C401 99 356 119 386 198Q396 259 297 307Q242 337 207 483M-8 331Q112 296 226 324T420 310Q484 302 533 335M170-8Q137 91 163 173T223 298Q305 394 385 489M96 480Q75 415 132 368Q186 299 177 231M224 113Q315 75 403 87L470 98M0 113Q155 110 202 135T353 168Q435 166 476 182M67 480Q45 342 103 273Q142 243 187 249Q300 264 381 262T521 268M447 0Q430 74 470 127Q479 164 440 199Q425 219 461 255T510 400Q503 465 524 480"/>
+    <path id="highway" d="M282 -8C283 105 313 119 274 200Q233 280 136 284T-12 377M236 253Q254 379 509 394L570 458M131 284Q34 361 19 490"/>
+    <g id="tree">
+      <ellipse fill="#518e74" opacity=".27" cy="1" rx="8" ry="2.7"/>
+      <path d="M0-24Q9-23 8-13Q10-4 0-4Q-9-4-7-12Q-7-22 0-24" fill="#408367"/>
+      <ellipse cx="-2" cy="-15" rx="6" ry="9" fill="#72b778"/>
+      <path d="M0 0v-14m0 7-4-5" stroke="#456e57" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+    </g>
+    <g id="trees"><use xlink:href="#tree" transform="translate(-8 4) scale(.72)"/><use xlink:href="#tree" transform="translate(3) scale(1.02)"/><use xlink:href="#tree" transform="translate(12 6) scale(.6)"/></g>
+    <g id="house">
+      <path d="M-10 0v-13L-3-19L6-12v12" fill="#fff6d9"/>
+      <path d="M6-12h7V0H6" fill="#c68668"/>
+      <path d="M-12-12L-4-20H7L15-12H3L-4-17L-9-12Z" fill="#d86443"/>
+      <path d="M-3 0v-7m-4-2v-2m7 2v-2" stroke="#557783" stroke-width="2.4"/>
+    </g>
+    <g id="village"><use xlink:href="#house" transform="translate(-9 3) scale(.68)"/><use xlink:href="#house" transform="translate(10) scale(.9)"/><use xlink:href="#tree" transform="translate(0 7) scale(.63)"/></g>
+    <g id="bridge">
+      <path d="M-15 0H15" stroke="#8d6e5c" stroke-width="12"/><path d="M-15 0H15" stroke="#efb48b" stroke-width="8"/>
+      <path d="M-12-5V5M-5-5V5M3-5V5M11-5V5" stroke="#8d6e5c" stroke-width="1.8"/>
+    </g>
+    <g id="boat">
+      <ellipse cy="2" rx="15" ry="2" fill="#439cb7"/>
+      <path d="M-14-6H14L9 0H-9Z" fill="#254c76"/>
+      <path d="M-13-8L-1-29V-8ZM2-8v-20L13-8Z" fill="#fffde8"/>
+      <path d="M-10-13L-7-18H-1V-13ZM0-30H-8L0-33Z" fill="#ef7c5f"/>
+    </g>
+    <path id="bird" d="M0 0Q6-2 9 2Q13-2 18 0Q13 0 9 5Q6 0 0 0" fill="#27627f"/>
+    <clipPath id="landclip"><use xlink:href="#shore"/></clipPath>
+  </defs>
+  <rect width="640" height="480" fill="url(#sea)"/>
+  <rect width="640" height="480" fill="url(#wave)"/>
+  <use xlink:href="#shore" fill="none" stroke="#cbfffa" stroke-width="37" opacity=".32"/>
+  <use xlink:href="#shore" fill="none" stroke="#ddffff" stroke-width="16"/>
+  <use xlink:href="#shore" fill="url(#land)" stroke="#f6c97d" stroke-width="10"/>
+  <g clip-path="url(#landclip)">
+    <use xlink:href="#parks" fill="url(#park)"/>
+    <use xlink:href="#parks" fill="url(#grove)" opacity=".48"/>
+    <path d="M97 122Q139 44 227 83L320 22Q455 22 451 92Q432 175 496 179L473 225Q452 299 530 333L492 409Q419 370 385 375Q272 319 282 269L267 184Q198 172 187 206Z" fill="url(#block)" opacity=".85"/>
+    <use xlink:href="#roads" fill="none" stroke="#fff8dc" stroke-width="4"/>
+    <use xlink:href="#highway" fill="none" stroke="#fffdf2" stroke-width="9"/>
+    <use xlink:href="#highway" fill="none" stroke="#edc889" stroke-width="5"/>
+    <path d="M-10 425Q135 416 164 354T324 191Q363 163 357-5" fill="none" stroke="#b6ab86" stroke-width="2" stroke-dasharray="4 3"/>
+    <use xlink:href="#river" fill="none" stroke="#f6fcf2" stroke-width="24"/>
+    <use xlink:href="#river" fill="none" stroke="#81cadd" stroke-width="18"/>
+    <use xlink:href="#river" fill="none" stroke="#66b3d3" stroke-width="4" opacity=".52"/>
+  </g>
+  <use xlink:href="#bridge" transform="translate(170 184) rotate(70)"/>
+  <use xlink:href="#bridge" transform="translate(272 197) rotate(-61)"/>
+  <use xlink:href="#bridge" transform="translate(385 212) rotate(85)"/>
+  <use xlink:href="#bridge" transform="translate(431 217) rotate(71)"/>
+  <use xlink:href="#trees" x="50" y="38"/><use xlink:href="#trees" x="103" y="42"/><use xlink:href="#trees" x="74" y="88"/>
+  <use xlink:href="#tree" x="19" y="109"/><use xlink:href="#tree" x="118" y="146"/><use xlink:href="#tree" x="226" y="47"/>
+  <use xlink:href="#trees" x="310" y="65"/><use xlink:href="#trees" x="276" y="141"/>
+  <use xlink:href="#trees" x="32" y="188"/><use xlink:href="#trees" x="351" y="188"/>
+  <use xlink:href="#trees" x="230" y="240"/><use xlink:href="#tree" x="162" y="273"/><use xlink:href="#tree" x="201" y="310"/>
+  <use xlink:href="#trees" x="44" y="359"/><use xlink:href="#trees" x="205" y="361"/>
+  <use xlink:href="#village" x="223" y="434"/><use xlink:href="#trees" x="36" y="437"/>
+  <use xlink:href="#trees" x="89" y="470"/><use xlink:href="#trees" x="261" y="454"/>
+  <use xlink:href="#trees" x="448" y="387"/><use xlink:href="#trees" x="527" y="424"/>
+  <use xlink:href="#trees" x="442" y="468"/><use xlink:href="#tree" x="491" y="316"/>
+  <use xlink:href="#village" x="136" y="85"/><use xlink:href="#village" x="370" y="124"/>
+  <use xlink:href="#village" x="321" y="274"/><use xlink:href="#village" x="446" y="282"/>
+  <use xlink:href="#village" x="265" y="342"/><use xlink:href="#village" x="500" y="379"/>
+  <use xlink:href="#boat" transform="translate(582 108) scale(1.32)"/>
+  <use xlink:href="#boat" x="599" y="334"/>
+  <use xlink:href="#bird" x="543" y="51"/><use xlink:href="#bird" x="582" y="39"/>
+  <use xlink:href="#bird" x="583" y="286"/><use xlink:href="#bird" x="609" y="271"/>
+  <text x="390" y="323" fill="#534830" stroke="#fff3d7" stroke-width="5" paint-order="stroke" font-family="Georgia,serif" font-size="23" text-anchor="middle" letter-spacing="1">Sunderland</text>
+  <text x="131" y="207" fill="#245e7b" font-family="Georgia,serif" font-style="italic" font-size="13" text-anchor="middle" transform="rotate(-11 125 206)">River Wear</text>
+  <text x="593" y="203" fill="#165575" font-family="Georgia,serif" font-size="17" font-style="italic" text-anchor="middle" letter-spacing="1" transform="rotate(73 593 203)">North Sea</text>
+  <g transform="translate(603 424)">
+    <circle r="23" fill="#faf4dc" stroke="#407489" stroke-width="1.2"/>
+    <circle r="18" fill="none" stroke="#407489" stroke-width="2" stroke-dasharray="1 3.7"/>
+    <path d="M0-22L6 0L0 22L-6 0Z" fill="#264869"/><path d="M0-22L6 0H-6Z" fill="#df5649"/>
+    <text y="-28" text-anchor="middle" font-size="13" font-weight="bold" font-family="Arial" fill="#214564">N</text>
+  </g>
+</svg>
