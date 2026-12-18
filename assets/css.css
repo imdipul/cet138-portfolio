@@ -1,0 +1,169 @@
+.style-lab {
+  display: grid;
+  grid-template-columns: minmax(275px,1fr) minmax(0,2.2fr);
+  gap: clamp(24px,3vw,40px);
+  align-items: start;
+}
+.style-lab h2 { font-size:1.22rem }
+.style-lab .style-row h3 { font-size:1.05rem }
+.style-row, #settings label, .presets, .swatches, .card-actions {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:7px;
+  flex-wrap:wrap;
+}
+#settings { display:grid; gap:17px; min-width:0 }
+#settings button, #inspect-box {
+  font-size:.86rem;
+  font-weight:650;
+  color:var(--accent);
+  padding:5px 0;
+}
+#settings button:hover, #inspect-box:hover { text-decoration:underline; text-underline-offset:4px }
+#settings fieldset { padding:0; margin:0; border:0; min-width:0 }
+#settings legend { padding:0; margin-bottom:9px }
+.card-scenes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px }
+#settings .card-scenes label {
+  position:relative;
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  color:var(--muted);
+  gap:5px;
+  text-align:center;
+  font-size:.8rem;
+  cursor:pointer;
+}
+.card-scenes label:has(:checked) { color:var(--accent) !important }
+.card-scenes input { position:absolute; inset:0; margin:0; width:100%; height:100%; opacity:0; cursor:pointer }
+.card-scenes img { width:100%; height:54px; object-fit:cover; object-position:center 42%; border-radius:8px }
+.card-scenes input:checked + img { outline:2px solid var(--accent); outline-offset:2px }
+.card-scenes input:focus-visible + img { outline:3px solid var(--text); outline-offset:3px }
+#settings input[type=range] { display:block; width:100%; margin:2px 0 0; height:25px; cursor:pointer }
+#settings output, #size-note, #zoom, #caption-length { color:var(--accent); font:550 .81rem/1.4 var(--mono) }
+#caption-length, #zoom { color:var(--muted) }
+.presets { margin-top:5px }
+#settings .presets button {
+  flex:1;
+  background:var(--raised);
+  border:1px solid var(--line);
+  border-radius:7px;
+  min-height:36px;
+  padding:5px;
+  font-size:.8rem;
+  color:var(--text);
+}
+#settings .presets button[aria-pressed=true] { border-color:var(--accent); color:var(--accent) }
+.style-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px }
+#settings .style-pair label { gap:4px }
+#settings select { padding:8px; min-height:40px; font-weight:450; font-size:.9rem; min-width:0 }
+#settings textarea { display:block; font-size:.95rem; margin-top:6px; padding:9px 11px; resize:vertical }
+.swatches { justify-content:flex-start; gap:13px }
+.swatches input {
+  appearance:none;
+  border-radius:50%;
+  width:32px;
+  height:32px;
+  cursor:pointer;
+  margin:0;
+  border:2px solid var(--panel);
+  box-shadow:0 0 0 1px color-mix(in srgb,var(--line) 70%,var(--muted));
+}
+.swatches input:checked { box-shadow:0 0 0 2px var(--accent) }
+.swatches input:checked::after { content:'✓'; font-size:1.1rem; display:grid; place-items:center; color:#192039; font-weight:bold }
+.css-view { min-width:0 }
+.workspace {
+  padding:30px 15px;
+  margin:16px 0 9px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:radial-gradient(var(--line) 1px,transparent 1.3px) center/16px 16px,var(--raised);
+  display:grid;
+  align-content:center;
+  min-height:332px;
+  grid-template-columns:minmax(0,1fr);
+  overflow:hidden;
+}
+#fit { position:relative }
+#fit .postcard-frame { position:absolute; top:0; left:50%; transform-origin:top center; max-width:none }
+.postcard img { max-width:100% }
+.card-meta { margin-bottom:19px }
+.css-credit { font-size:.79rem; color:var(--muted) }
+.css-credit a { text-underline-offset:3px; text-decoration:underline }
+#inspect-box { display:flex; align-items:center; gap:7px }
+#box-guide {
+  position:absolute;
+  inset:0;
+  display:grid;
+  place-items:center;
+  border:var(--edge) solid #ef720f;
+  box-shadow:inset 0 0 0 var(--inset) #46d29e9e;
+  pointer-events:none;
+}
+#box-guide[hidden] { display:none }
+#box-guide::before {
+  content:"";
+  position:absolute;
+  inset:var(--inset);
+  background:#4c89f52f;
+  border:2px dashed #1656ba;
+}
+#box-guide span {
+  position:relative;
+  font:600 14px/1.5 var(--mono);
+  color:white;
+  background:#0f315e;
+  padding:5px 10px;
+  border-radius:6px;
+}
+.box-values { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px; margin:13px 0 10px }
+.box-values div { border:1px solid var(--line); padding:10px 13px; border-radius:9px }
+.box-values dt { font-size:.85rem; letter-spacing:0; font-weight:600; display:flex; align-items:center; gap:6px }
+.box-values dt::before { content:""; width:10px; height:10px; background:#ec7826; border-radius:3px; flex:none }
+.box-values div:nth-child(2) dt::before { background:#16ae81 }
+.box-values div:nth-child(3) dt::before { background:#4989f2 }
+.box-values dd { margin-top:7px; color:var(--muted); font:.84rem/1.35 var(--mono) }
+#measure { font:.85rem/1.65 var(--mono); color:var(--muted) }
+.card-actions { margin-top:18px; gap:10px; justify-content:flex-start }
+#card-status { font-size:.86rem; margin-top:7px; color:var(--muted) }
+.live-css { margin-top:25px; border-top:1px solid var(--line); padding-top:18px }
+.live-css summary { font-weight:650; cursor:pointer }
+.live-css pre {
+  padding:16px 20px;
+  overflow:auto;
+  border-radius:12px;
+  font-size:.86rem;
+  color:var(--text);
+  background:var(--raised);
+  margin-top:14px;
+  max-height:360px;
+}
+@media(max-width:1040px) {
+  .card-sliders { grid-template-columns:minmax(0,1fr); gap:10px }
+  .box-values div { padding:9px }
+}
+@media(max-width:835px) {
+  .style-lab { grid-template-columns:minmax(0,1fr) }
+  #settings { grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:20px }
+  #settings > .style-row { grid-column:1/-1 }
+  .card-scenes img { height:60px }
+  .workspace { min-height:0 }
+}
+@media(max-width:620px) {
+  #settings { grid-template-columns:minmax(0,1fr); gap:14px }
+  .card-sliders { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px }
+  #settings .card-sliders label { flex-direction:column; align-items:flex-start }
+  .swatches { gap:12px }
+  .workspace { padding:19px 8px }
+  #settings label { font-size:.85rem }
+  .box-values { gap:6px }
+  .box-values div { padding:9px 6px }
+  .box-values dt { font-size:.77rem; gap:4px }
+  .box-values dd { font-size:.75rem }
+  .card-actions button { flex:auto; padding:9px 10px; font-size:.87rem }
+  .live-css pre { padding:15px }
+}
+@media(forced-colors:active) {
+  .swatches input { appearance:auto }
+  .card-scenes input:checked + img { outline-color:Highlight }
+}
